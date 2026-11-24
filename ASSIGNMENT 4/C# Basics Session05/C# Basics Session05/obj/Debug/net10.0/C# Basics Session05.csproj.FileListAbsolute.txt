@@ -1,0 +1,16 @@
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\ASSIGNMENT 4\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\ASSIGNMENT 4\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.AssemblyInfoInputs.cache
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\ASSIGNMENT 4\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.AssemblyInfo.cs
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\ASSIGNMENT 4\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\ASSIGNMENT 4\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.sourcelink.json
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\ASSIGNMENT 4\C# Basics Session05\C# Basics Session05\bin\Debug\net10.0\C# Basics Session05.exe
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\ASSIGNMENT 4\C# Basics Session05\C# Basics Session05\bin\Debug\net10.0\C# Basics Session05.deps.json
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\ASSIGNMENT 4\C# Basics Session05\C# Basics Session05\bin\Debug\net10.0\C# Basics Session05.runtimeconfig.json
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\ASSIGNMENT 4\C# Basics Session05\C# Basics Session05\bin\Debug\net10.0\C# Basics Session05.dll
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\ASSIGNMENT 4\C# Basics Session05\C# Basics Session05\bin\Debug\net10.0\C# Basics Session05.pdb
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\ASSIGNMENT 4\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.dll
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\ASSIGNMENT 4\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\refint\C# Basics Session05.dll
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\ASSIGNMENT 4\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.pdb
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\ASSIGNMENT 4\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.genruntimeconfig.cache
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\ASSIGNMENT 4\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\ref\C# Basics Session05.dll
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\ASSIGNMENT 4\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\C# Basic.F36C672C.Up2Date
