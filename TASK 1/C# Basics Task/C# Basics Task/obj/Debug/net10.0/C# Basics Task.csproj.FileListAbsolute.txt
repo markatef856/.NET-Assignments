@@ -1,0 +1,19 @@
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\bin\Debug\net10.0\C# Basics Task.exe
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\bin\Debug\net10.0\C# Basics Task.deps.json
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\bin\Debug\net10.0\C# Basics Task.runtimeconfig.json
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\bin\Debug\net10.0\C# Basics Task.dll
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\bin\Debug\net10.0\C# Basics Task.pdb
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\bin\Debug\net10.0\MemeberClass.dll
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\bin\Debug\net10.0\MemeberClass.pdb
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\obj\Debug\net10.0\C# Basics Task.csproj.AssemblyReference.cache
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\obj\Debug\net10.0\C# Basics Task.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\obj\Debug\net10.0\C# Basics Task.AssemblyInfoInputs.cache
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\obj\Debug\net10.0\C# Basics Task.AssemblyInfo.cs
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\obj\Debug\net10.0\C# Basics Task.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\obj\Debug\net10.0\C# Basics Task.sourcelink.json
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\obj\Debug\net10.0\C# Basic.3CA6D141.Up2Date
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\obj\Debug\net10.0\C# Basics Task.dll
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\obj\Debug\net10.0\refint\C# Basics Task.dll
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\obj\Debug\net10.0\C# Basics Task.pdb
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\obj\Debug\net10.0\C# Basics Task.genruntimeconfig.cache
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\C# Basics Task\obj\Debug\net10.0\ref\C# Basics Task.dll

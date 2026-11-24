@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\C# Basics Task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20B03EE0-D531-0111-8145-D16336A23B21}|C# Basics Task\\C# Basics Task.csproj|c:\\users\\pc\\source\\repos\\.net assignments\\task 1\\c# basics task\\c# basics task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B03EE0-D531-0111-8145-D16336A23B21}|C# Basics Task\\C# Basics Task.csproj|solutionrelative:c# basics task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB80D10A-38BC-BA15-E1E6-4A874D4D31CB}|MemeberClass\\MemeberClass.csproj|c:\\users\\pc\\source\\repos\\.net assignments\\task 1\\c# basics task\\memeberclass\\membergender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB80D10A-38BC-BA15-E1E6-4A874D4D31CB}|MemeberClass\\MemeberClass.csproj|solutionrelative:memeberclass\\membergender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B03EE0-D531-0111-8145-D16336A23B21}|C# Basics Task\\C# Basics Task.csproj|c:\\users\\pc\\source\\repos\\.net assignments\\task 1\\c# basics task\\c# basics task\\c# basics task.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{20B03EE0-D531-0111-8145-D16336A23B21}|C# Basics Task\\C# Basics Task.csproj|solutionrelative:c# basics task\\c# basics task.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB80D10A-38BC-BA15-E1E6-4A874D4D31CB}|MemeberClass\\MemeberClass.csproj|c:\\users\\pc\\source\\repos\\.net assignments\\task 1\\c# basics task\\memeberclass\\membershiptype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB80D10A-38BC-BA15-E1E6-4A874D4D31CB}|MemeberClass\\MemeberClass.csproj|solutionrelative:memeberclass\\membershiptype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB80D10A-38BC-BA15-E1E6-4A874D4D31CB}|MemeberClass\\MemeberClass.csproj|c:\\users\\pc\\source\\repos\\.net assignments\\task 1\\c# basics task\\memeberclass\\memeber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB80D10A-38BC-BA15-E1E6-4A874D4D31CB}|MemeberClass\\MemeberClass.csproj|solutionrelative:memeberclass\\memeber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\C# Basics Task\\C# Basics Task\\Program.cs",
+              "RelativeDocumentMoniker": "C# Basics Task\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\C# Basics Task\\C# Basics Task\\Program.cs",
+              "RelativeToolTip": "C# Basics Task\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T10:29:17.696Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MemberGender.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\C# Basics Task\\MemeberClass\\MemberGender.cs",
+              "RelativeDocumentMoniker": "MemeberClass\\MemberGender.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\C# Basics Task\\MemeberClass\\MemberGender.cs",
+              "RelativeToolTip": "MemeberClass\\MemberGender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T11:03:42.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "C# Basics Task.csproj",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\C# Basics Task\\C# Basics Task\\C# Basics Task.csproj",
+              "RelativeDocumentMoniker": "C# Basics Task\\C# Basics Task.csproj",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\C# Basics Task\\C# Basics Task\\C# Basics Task.csproj",
+              "RelativeToolTip": "C# Basics Task\\C# Basics Task.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-24T10:36:23.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MembershipType.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\C# Basics Task\\MemeberClass\\MembershipType.cs",
+              "RelativeDocumentMoniker": "MemeberClass\\MembershipType.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\C# Basics Task\\MemeberClass\\MembershipType.cs",
+              "RelativeToolTip": "MemeberClass\\MembershipType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T10:33:56.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Memeber.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\C# Basics Task\\MemeberClass\\Memeber.cs",
+              "RelativeDocumentMoniker": "MemeberClass\\Memeber.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\C# Basics Task\\MemeberClass\\Memeber.cs",
+              "RelativeToolTip": "MemeberClass\\Memeber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T10:30:14.865Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

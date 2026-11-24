@@ -1,0 +1,13 @@
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\MemeberClass\bin\Debug\net10.0\MemeberClass.deps.json
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\MemeberClass\bin\Debug\net10.0\MemeberClass.dll
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\MemeberClass\bin\Debug\net10.0\MemeberClass.pdb
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\MemeberClass\obj\Debug\net10.0\MemeberClass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\MemeberClass\obj\Debug\net10.0\MemeberClass.AssemblyInfoInputs.cache
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\MemeberClass\obj\Debug\net10.0\MemeberClass.AssemblyInfo.cs
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\MemeberClass\obj\Debug\net10.0\MemeberClass.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\MemeberClass\obj\Debug\net10.0\MemeberClass.sourcelink.json
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\MemeberClass\obj\Debug\net10.0\MemeberClass.dll
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\MemeberClass\obj\Debug\net10.0\refint\MemeberClass.dll
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\MemeberClass\obj\Debug\net10.0\MemeberClass.pdb
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\MemeberClass\obj\Debug\net10.0\ref\MemeberClass.dll
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\TASK 1\C# Basics Task\MemeberClass\obj\Debug\net10.0\MemeberC.C16E726B.Up2Date
