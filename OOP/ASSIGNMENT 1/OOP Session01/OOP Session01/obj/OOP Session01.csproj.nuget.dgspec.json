@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\OOP Session01\\OOP Session01\\OOP Session01.csproj": {}
+    "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 1\\OOP Session01\\OOP Session01\\OOP Session01.csproj": {}
   },
   "projects": {
-    "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\OOP Session01\\OOP Session01\\OOP Session01.csproj": {
+    "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 1\\OOP Session01\\OOP Session01\\OOP Session01.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\OOP Session01\\OOP Session01\\OOP Session01.csproj",
+        "projectUniqueName": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 1\\OOP Session01\\OOP Session01\\OOP Session01.csproj",
         "projectName": "OOP Session01",
-        "projectPath": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\OOP Session01\\OOP Session01\\OOP Session01.csproj",
+        "projectPath": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 1\\OOP Session01\\OOP Session01\\OOP Session01.csproj",
         "packagesPath": "C:\\Users\\PC\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\OOP Session01\\OOP Session01\\obj\\",
+        "outputPath": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 1\\OOP Session01\\OOP Session01\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\PC\\AppData\\Roaming\\NuGet\\NuGet.Config",
