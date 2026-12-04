@@ -7,7 +7,11 @@ namespace OOP_Session02
 {
     public class InternationalShipment : Shipment
     {
-        public InternationalShipment(string destinationCountry,decimal customsFee ,string trackingCode, string description, int weight, double deliveryFee, DeliveryAddress destination) : base(trackingCode, description, weight, deliveryFee, destination)
+        public InternationalShipment()
+        {
+            
+        }
+        public InternationalShipment(string destinationCountry,decimal customsFee ,string trackingCode, string description, double weight, double deliveryFee) : base(trackingCode, description, weight, deliveryFee)
         {
             DestinationCountry = destinationCountry;
             CustomsFee = customsFee;
@@ -50,12 +54,23 @@ namespace OOP_Session02
                 }
             }
         }
-        public override int EstimatedCost
+        public override double EstimatedCost
         {
             get
             {
-                return (int)(base.EstimatedCost + CustomsFee);
+                return base.EstimatedCost + (double)CustomsFee;
             }
+        }
+        public override void PrintShipment()
+        {
+            Console.WriteLine("----------International Shipment----------");
+            base.PrintShipment();
+            Console.WriteLine($"DestinationCountry: {DestinationCountry}");
+            Console.WriteLine($"CustomsFee: {CustomsFee}");
+        }
+        public virtual void GenerateCustomsReport()
+        {
+            Console.WriteLine($"Customs Report for {TrackingCode}: Destination = {DestinationCountry}, Customs Fee = {CustomsFee}");
         }
     }
 }

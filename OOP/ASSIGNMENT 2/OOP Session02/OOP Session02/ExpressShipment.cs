@@ -7,7 +7,7 @@ namespace OOP_Session02
 {
     public class ExpressShipment : Shipment
     {
-        public ExpressShipment(decimal extraFee, string trackingCode, string description, int weight, double deliveryFee,DeliveryAddress destination) : base(trackingCode, description, weight, deliveryFee, destination)
+        public ExpressShipment(decimal extraFee, string trackingCode, string description, double weight, double deliveryFee) : base(trackingCode, description, weight, deliveryFee)
         {
             ExtraFee = extraFee;
         }
@@ -31,12 +31,18 @@ namespace OOP_Session02
                 }
             }
          }
-        public override int EstimatedCost
+        public override double EstimatedCost
         {
             get
             {
-                return (int)(base.EstimatedCost + ExtraFee);
+                return (double)(base.EstimatedCost +( double)ExtraFee);
             }
+        }
+        public override void PrintShipment()
+        {
+            Console.WriteLine("----------Express Shipment----------");
+            base.PrintShipment();
+            Console.WriteLine($"ExtraFee: {ExtraFee}");
         }
     }
 }

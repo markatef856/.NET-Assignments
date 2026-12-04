@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Text;
 
@@ -9,7 +10,7 @@ namespace OOP_Session02
         #region PrivateFields
         private string _TrackingCode;
         private string _Description;
-        private int _Weight;
+        private double _Weight;
         private double _DeliveryFee;
 
         private DeliveryAddress _Destination;
@@ -54,7 +55,7 @@ namespace OOP_Session02
 
             }
         }
-        public int Weight
+        public double Weight
         {
             get
             {
@@ -103,16 +104,20 @@ namespace OOP_Session02
                 _Destination = value;
             }
         }
-        public virtual int EstimatedCost
+        public virtual double EstimatedCost
         {
             get
             {
-                return (int)_DeliveryFee + (_Weight * 5);
+                return (double)_DeliveryFee + (_Weight * 5);
             }
         }
         #endregion
 
         #region Constructors
+        public Shipment()
+        {
+            
+        }
         public Shipment(string trackingCode)
 
         {
@@ -122,13 +127,21 @@ namespace OOP_Session02
             this.TrackingCode = trackingCode;
             Destination = default(DeliveryAddress);
         }
-        public Shipment(string trackingCode, string description, int weight, double deliveryFee, DeliveryAddress destination)
+        public Shipment(string trackingCode, string description, double weight, double deliveryFee)
         {
             TrackingCode = trackingCode;
             Description = description;
             Weight = weight;
             DeliveryFee = deliveryFee;
-            Destination = destination;
+       
+        }
+        public Shipment(string trackingCode, string description, double weight, double deliveryFee, int BuildingNumber, string street, string city)
+        {
+            TrackingCode = trackingCode;
+            Description = description;
+            Weight = weight;
+            DeliveryFee = deliveryFee;
+            Destination = new DeliveryAddress( BuildingNumber,  street, city);
         }
 
 
@@ -146,7 +159,7 @@ namespace OOP_Session02
                 DeliveryFee = (double)newFee;
             }
         }
-        public void PrintShipment()
+        public virtual void PrintShipment()
         {
             Console.WriteLine("Shipment Details:".ToUpper());
             Console.WriteLine($"TrackingCode: {TrackingCode}");
@@ -154,8 +167,30 @@ namespace OOP_Session02
             Console.WriteLine($"Weight: {Weight}");
             Console.WriteLine($"DeliveryFee: {DeliveryFee}");
             Console.WriteLine($"EstimatedCost: {EstimatedCost}");
-            Console.Write("Destination: ");
-            Destination.GetfullAddress();
+          
+        }
+        
+        public virtual void UpdateWeight(double NewWeight)
+        {
+            if (NewWeight < 0)
+            {
+                Console.WriteLine("Weight must be greater than 0");
+            }
+            else
+            {
+                Weight = NewWeight;
+            }
+        }
+        public virtual void UpdateWeight(double NewWeight,double Packing)
+        {
+            if (NewWeight < 0 || Packing < 0)
+            {
+                Console.WriteLine("Weight and Packing must be greater than 0");
+            }
+            else
+            {
+                Weight = NewWeight+Packing;
+            }
         }
         #endregion
     }

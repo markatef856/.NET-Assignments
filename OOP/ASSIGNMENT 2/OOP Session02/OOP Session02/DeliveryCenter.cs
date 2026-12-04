@@ -1,6 +1,8 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
+using OOP_Session02;
+using OOP_Session03;
 
 namespace OOP_Session02
 {
@@ -8,6 +10,7 @@ namespace OOP_Session02
     {
         private Shipment[] shipments = new Shipment[20];
         public string CenterName { get; set; }
+        public Driver Driver { get; set; }
 
         public Shipment this[int index]
         {
@@ -65,13 +68,13 @@ namespace OOP_Session02
         }
         public void PrintAllShipments()
         {
-            Console.WriteLine($"Center Name: {CenterName}");
-            for (int i = 0; i < shipments.Length; i++)
+            
+            foreach (var shipment in shipments)
             {
-                if (shipments[i] != null)
+                if (shipment != null)
                 {
-                    shipments[i].PrintShipment();
-                    Console.WriteLine("--------------------");
+                    shipment.PrintShipment();
+                    Console.WriteLine("------------------------------");
                 }
             }
         }
