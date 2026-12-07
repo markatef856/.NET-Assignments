@@ -1,7 +1,7 @@
-﻿using System;
+﻿using OOP_Session02;
+using System;
 using System.Collections.Generic;
 using System.Text;
-using OOP_Session02;
 
 namespace OOP_Session02
 {
@@ -30,12 +30,12 @@ namespace OOP_Session02
                     _ExtraFee = value;
                 }
             }
-         }
+        }
         public override double EstimatedCost
         {
             get
             {
-                return (double)(base.EstimatedCost +( double)ExtraFee);
+                return (double)(base.EstimatedCost + (double)ExtraFee);
             }
         }
         public override void PrintShipment()

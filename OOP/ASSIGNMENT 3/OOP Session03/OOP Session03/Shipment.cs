@@ -116,7 +116,7 @@ namespace OOP_Session02
         #region Constructors
         public Shipment()
         {
-            
+
         }
         public Shipment(string trackingCode)
 
@@ -133,7 +133,7 @@ namespace OOP_Session02
             Description = description;
             Weight = weight;
             DeliveryFee = deliveryFee;
-       
+
         }
         public Shipment(string trackingCode, string description, double weight, double deliveryFee, int BuildingNumber, string street, string city)
         {
@@ -141,7 +141,7 @@ namespace OOP_Session02
             Description = description;
             Weight = weight;
             DeliveryFee = deliveryFee;
-            Destination = new DeliveryAddress( BuildingNumber,  street, city);
+            Destination = new DeliveryAddress(BuildingNumber, street, city);
         }
 
 
@@ -167,9 +167,9 @@ namespace OOP_Session02
             Console.WriteLine($"Weight: {Weight}");
             Console.WriteLine($"DeliveryFee: {DeliveryFee}");
             Console.WriteLine($"EstimatedCost: {EstimatedCost}");
-          
+
         }
-        
+
         public virtual void UpdateWeight(double NewWeight)
         {
             if (NewWeight < 0)
@@ -181,7 +181,7 @@ namespace OOP_Session02
                 Weight = NewWeight;
             }
         }
-        public virtual void UpdateWeight(double NewWeight,double Packing)
+        public virtual void UpdateWeight(double NewWeight, double Packing)
         {
             if (NewWeight < 0 || Packing < 0)
             {
@@ -189,7 +189,7 @@ namespace OOP_Session02
             }
             else
             {
-                Weight = NewWeight+Packing;
+                Weight = NewWeight + Packing;
             }
         }
         #endregion

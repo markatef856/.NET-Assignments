@@ -8,7 +8,7 @@ namespace OOP_Session02
     {
         public CompletedShipment() : base()
         {
-            
+
         }
     }
 }

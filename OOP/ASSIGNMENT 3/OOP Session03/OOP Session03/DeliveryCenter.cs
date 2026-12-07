@@ -1,8 +1,8 @@
-﻿using System;
+﻿using OOP_Session02;
+using OOP_Session03;
+using System;
 using System.Collections.Generic;
 using System.Text;
-using OOP_Session02;
-using OOP_Session03;
 
 namespace OOP_Session02
 {
@@ -68,7 +68,7 @@ namespace OOP_Session02
         }
         public void PrintAllShipments()
         {
-            
+
             foreach (var shipment in shipments)
             {
                 if (shipment != null)

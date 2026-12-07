@@ -10,24 +10,11 @@
         "runtime": {
           "OOP Session03.dll": {}
         }
-      },
-      "OOP Session02/1.0.0": {
-        "runtime": {
-          "OOP Session02.dll": {
-            "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.0.0.0"
-          }
-        }
       }
     }
   },
   "libraries": {
     "OOP Session03/1.0.0": {
-      "type": "project",
-      "serviceable": false,
-      "sha512": ""
-    },
-    "OOP Session02/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

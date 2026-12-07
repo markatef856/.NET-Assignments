@@ -1,14 +1,8 @@
-C:\Users\PC\source\repos\.NET ASSIGNMENTS\OOP\ASSIGNMENT 3\OOP Session03\OOP Session03\bin\Debug\net10.0\OOP Session02.deps.json
-C:\Users\PC\source\repos\.NET ASSIGNMENTS\OOP\ASSIGNMENT 3\OOP Session03\OOP Session03\bin\Debug\net10.0\OOP Session02.runtimeconfig.json
-C:\Users\PC\source\repos\.NET ASSIGNMENTS\OOP\ASSIGNMENT 3\OOP Session03\OOP Session03\bin\Debug\net10.0\OOP Session02.exe
 C:\Users\PC\source\repos\.NET ASSIGNMENTS\OOP\ASSIGNMENT 3\OOP Session03\OOP Session03\bin\Debug\net10.0\OOP Session03.exe
 C:\Users\PC\source\repos\.NET ASSIGNMENTS\OOP\ASSIGNMENT 3\OOP Session03\OOP Session03\bin\Debug\net10.0\OOP Session03.deps.json
 C:\Users\PC\source\repos\.NET ASSIGNMENTS\OOP\ASSIGNMENT 3\OOP Session03\OOP Session03\bin\Debug\net10.0\OOP Session03.runtimeconfig.json
 C:\Users\PC\source\repos\.NET ASSIGNMENTS\OOP\ASSIGNMENT 3\OOP Session03\OOP Session03\bin\Debug\net10.0\OOP Session03.dll
 C:\Users\PC\source\repos\.NET ASSIGNMENTS\OOP\ASSIGNMENT 3\OOP Session03\OOP Session03\bin\Debug\net10.0\OOP Session03.pdb
-C:\Users\PC\source\repos\.NET ASSIGNMENTS\OOP\ASSIGNMENT 3\OOP Session03\OOP Session03\bin\Debug\net10.0\OOP Session02.dll
-C:\Users\PC\source\repos\.NET ASSIGNMENTS\OOP\ASSIGNMENT 3\OOP Session03\OOP Session03\bin\Debug\net10.0\OOP Session02.pdb
-C:\Users\PC\source\repos\.NET ASSIGNMENTS\OOP\ASSIGNMENT 3\OOP Session03\OOP Session03\obj\Debug\net10.0\OOP Session03.csproj.AssemblyReference.cache
 C:\Users\PC\source\repos\.NET ASSIGNMENTS\OOP\ASSIGNMENT 3\OOP Session03\OOP Session03\obj\Debug\net10.0\OOP Session03.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\PC\source\repos\.NET ASSIGNMENTS\OOP\ASSIGNMENT 3\OOP Session03\OOP Session03\obj\Debug\net10.0\OOP Session03.AssemblyInfoInputs.cache
 C:\Users\PC\source\repos\.NET ASSIGNMENTS\OOP\ASSIGNMENT 3\OOP Session03\OOP Session03\obj\Debug\net10.0\OOP Session03.AssemblyInfo.cs

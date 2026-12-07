@@ -1,7 +1,7 @@
-﻿using System;
+﻿using OOP_Session02;
+using System;
 using System.Collections.Generic;
 using System.Text;
-using OOP_Session02;
 
 namespace OOP_Session02
 {
@@ -9,16 +9,16 @@ namespace OOP_Session02
     {
         public InternationalShipment()
         {
-            
+
         }
-        public InternationalShipment(string destinationCountry,decimal customsFee ,string trackingCode, string description, double weight, double deliveryFee) : base(trackingCode, description, weight, deliveryFee)
+        public InternationalShipment(string destinationCountry, decimal customsFee, string trackingCode, string description, double weight, double deliveryFee) : base(trackingCode, description, weight, deliveryFee)
         {
             DestinationCountry = destinationCountry;
             CustomsFee = customsFee;
         }
         private string _DestinationCountry;
         private decimal _CustomsFee;
-        public string DestinationCountry 
+        public string DestinationCountry
         {
             get
             {
@@ -26,7 +26,7 @@ namespace OOP_Session02
             }
             set
             {
-                if(string.IsNullOrWhiteSpace(value))
+                if (string.IsNullOrWhiteSpace(value))
                 {
                     Console.WriteLine("DestinationCountry cannot be null, empty, or whitespace.");
                 }
@@ -36,7 +36,7 @@ namespace OOP_Session02
                 }
             }
         }
-        public decimal CustomsFee 
+        public decimal CustomsFee
         {
             get
             {
@@ -44,7 +44,7 @@ namespace OOP_Session02
             }
             set
             {
-                if(value < 0)
+                if (value < 0)
                 {
                     Console.WriteLine("CustomsFee cannot be negative.");
                 }
