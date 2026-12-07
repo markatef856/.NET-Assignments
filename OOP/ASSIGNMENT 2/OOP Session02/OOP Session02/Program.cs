@@ -1,5 +1,4 @@
 ﻿using OOP_Session02;
-using OOP_Session03;
 #region Question 1
 
 //a) What is the difference between a class and a struct?
@@ -105,7 +104,7 @@ static StandardShipment ReadStandardShipment()
 
     DeliveryAddress destination = ReadAddress();
 
-    return new StandardShipment(trackingCode, description, weight, deliveryFee);
+    return new StandardShipment(trackingCode, description, weight, deliveryFee, destination);
 }
 
 static ExpressShipment ReadExpressShipment()
@@ -127,7 +126,7 @@ static ExpressShipment ReadExpressShipment()
 
     DeliveryAddress destination = ReadAddress();
 
-    return new ExpressShipment(extraFee, trackingCode, description, weight, deliveryFee);
+    return new ExpressShipment(extraFee, trackingCode, description, weight, deliveryFee, destination);
 }
 
 static InternationalShipment ReadInternationalShipment()
@@ -152,5 +151,5 @@ static InternationalShipment ReadInternationalShipment()
 
     DeliveryAddress destination = ReadAddress();
 
-    return new InternationalShipment(destinationCountry, customsFee, trackingCode, description, weight, deliveryFee);
+    return new InternationalShipment(destinationCountry, customsFee, trackingCode, description, weight, deliveryFee, destination);
 }

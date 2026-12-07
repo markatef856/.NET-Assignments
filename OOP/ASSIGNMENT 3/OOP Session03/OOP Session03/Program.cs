@@ -26,43 +26,43 @@ using OOP_Session03;
 #endregion
 
 
-    Driver D1 = new Driver(2, "Ahmed Mohamed", "0152227855");
-    DeliveryCenter Center1 = new DeliveryCenter();
-    Center1.Driver = D1;
-    StandardShipment Ship1 = new StandardShipment("SH001", "Laptop", 3, 80);
-    ExpressShipment Ship2 = new ExpressShipment(30, "SH002", "Mobile Phone", 2, 60);
-    InternationalShipment Ship3 = new InternationalShipment("Germany", 100, "SH003", "Television", 8, 120);
-    Shipment[] shipmentsArray = { Ship1, Ship2, Ship3 };
-    foreach (var Shipment in shipmentsArray)
-    {
-        Center1.AddShipment(Shipment);
-    }
+Driver D1 = new Driver(2, "Ahmed Mohamed", "0152227855");
+DeliveryCenter Center1 = new DeliveryCenter();
+Center1.Driver = D1;
+StandardShipment Ship1 = new StandardShipment("SH001", "Laptop", 3, 80);
+ExpressShipment Ship2 = new ExpressShipment(30, "SH002", "Mobile Phone", 2, 60);
+InternationalShipment Ship3 = new InternationalShipment("Germany", 100, "SH003", "Television", 8, 120);
+Shipment[] shipmentsArray = { Ship1, Ship2, Ship3 };
+foreach (var Shipment in shipmentsArray)
+{
+    Center1.AddShipment(Shipment);
+}
 Console.WriteLine("\n=======================================================\n");
 Console.WriteLine($"DELIVERY CENTER");
 Console.WriteLine("\n=======================================================\n");
 Console.WriteLine($"DRIVER: {D1.FullName}");
 Console.WriteLine("\n\n-------------------------------------------------------\n");
 Center1.PrintAllShipments();
-    foreach (var Shipment in shipmentsArray)
-    {
-        DeliveryHelper.PrintShipmentDetails(Shipment);
-    }
+foreach (var Shipment in shipmentsArray)
+{
+    DeliveryHelper.PrintShipmentDetails(Shipment);
+}
 
 Console.WriteLine("==========================================\r\nPrinting Using DeliveryHelper...\r\nStandard Shipment Printed Successfully.\r\nExpress Shipment Printed Successfully.\r\nInternational Shipment Printed Successfully.\r\n==========================================\r\n");
 Console.WriteLine("\n\n");
 Console.WriteLine("Updating Weight...\n\n");
-    Console.WriteLine($"original weight : {Ship1.Weight}\n\n");
-    Ship1.UpdateWeight(5);
-    Console.WriteLine($"Updated weight : {Ship1.Weight}\n\n");
-    Ship1.UpdateWeight(5, 0.5);
-    Console.WriteLine($"Updated weight with packing : {Ship1.Weight}\n\n");
+Console.WriteLine($"original weight : {Ship1.Weight}\n\n");
+Ship1.UpdateWeight(5);
+Console.WriteLine($"Updated weight : {Ship1.Weight}\n\n");
+Ship1.UpdateWeight(5, 0.5);
+Console.WriteLine($"Updated weight with packing : {Ship1.Weight}\n\n");
 Console.WriteLine("\n=======================================================\n");
 
 Console.WriteLine("Printing Using Shipment[]...\r\n");
 
-    foreach (var Shipment in shipmentsArray)
-    {
-        Shipment.PrintShipment();
-    }
+foreach (var Shipment in shipmentsArray)
+{
+    Shipment.PrintShipment();
+}
 // Sealed Class: CompletedShipment can be instantiated, but inheriting from it causes Compile Error CS0509 ('cannot derive from sealed type CompletedShipment').
 // Sealed Method: PriorityInternationalShipment overrides GenerateCustomsReport() as sealed, so any subclass trying to override it causes Compile Error CS0239.
