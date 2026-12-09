@@ -3,9 +3,10 @@ using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Text;
 
-namespace OOP_Session02
+namespace OOP_Session04
+
 {
-    public class Shipment
+    public abstract class Shipment : ITrackable , IInsurable
     {
         #region PrivateFields
         private string _TrackingCode;
@@ -92,7 +93,8 @@ namespace OOP_Session02
             }
         }
 
-
+        public abstract string GetTrackingStatus();
+        public abstract string CalculateInsurance();
         public DeliveryAddress Destination
         {
             get
@@ -104,13 +106,7 @@ namespace OOP_Session02
                 _Destination = value;
             }
         }
-        public virtual double EstimatedCost
-        {
-            get
-            {
-                return (double)_DeliveryFee + (_Weight * 5);
-            }
-        }
+        public abstract double EstimatedCost { get;}
         #endregion
 
         #region Constructors
@@ -159,16 +155,15 @@ namespace OOP_Session02
                 DeliveryFee = (double)newFee;
             }
         }
-        public virtual void PrintShipment()
-        {
-            Console.WriteLine("Shipment Details:".ToUpper());
-            Console.WriteLine($"TrackingCode: {TrackingCode}");
-            Console.WriteLine($"Description: {Description}");
-            Console.WriteLine($"Weight: {Weight}");
-            Console.WriteLine($"DeliveryFee: {DeliveryFee}");
-            Console.WriteLine($"EstimatedCost: {EstimatedCost}");
-          
-        }
+        public abstract void PrintShipment();
+        //{
+        //    Console.WriteLine("Shipment Details:".ToUpper());
+        //    Console.WriteLine($"TrackingCode: {TrackingCode}");
+        //    Console.WriteLine($"Description: {Description}");
+        //    Console.WriteLine($"Weight: {Weight}");
+        //    Console.WriteLine($"DeliveryFee: {DeliveryFee}");
+        //    Console.WriteLine($"EstimatedCost: {EstimatedCost}");
+        //}
         
         public virtual void UpdateWeight(double NewWeight)
         {

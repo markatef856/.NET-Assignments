@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\OOP Session01\\",
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 1\\OOP Session01\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3664D73C-C834-3AD6-1081-888CB5374DE4}|OOP Session01\\OOP Session01.csproj|c:\\users\\pc\\source\\repos\\.net assignments\\task 1\\oop session01\\oop session01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3664D73C-C834-3AD6-1081-888CB5374DE4}|OOP Session01\\OOP Session01.csproj|c:\\users\\pc\\source\\repos\\.net assignments\\oop\\assignment 1\\oop session01\\oop session01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3664D73C-C834-3AD6-1081-888CB5374DE4}|OOP Session01\\OOP Session01.csproj|solutionrelative:oop session01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -28,9 +28,9 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\OOP Session01\\OOP Session01\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 1\\OOP Session01\\OOP Session01\\Program.cs",
               "RelativeDocumentMoniker": "OOP Session01\\Program.cs",
-              "ToolTip": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\TASK 1\\OOP Session01\\OOP Session01\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 1\\OOP Session01\\OOP Session01\\Program.cs",
               "RelativeToolTip": "OOP Session01\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4BAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

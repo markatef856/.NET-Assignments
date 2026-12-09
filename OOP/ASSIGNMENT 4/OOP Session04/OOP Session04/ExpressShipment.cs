@@ -1,11 +1,11 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
-using OOP_Session02;
+using OOP_Session04;
 
-namespace OOP_Session02
+namespace OOP_Session04
 {
-    public class ExpressShipment : Shipment
+    public class ExpressShipment : Shipment , ITrackable, IInsurable
     {
         public ExpressShipment(decimal extraFee, string trackingCode, string description, double weight, double deliveryFee) : base(trackingCode, description, weight, deliveryFee)
         {
@@ -35,14 +35,30 @@ namespace OOP_Session02
         {
             get
             {
-                return (double)(base.EstimatedCost +( double)ExtraFee);
+                return (double)DeliveryFee + (Weight * 5)+ (double)ExtraFee;
             }
         }
+
         public override void PrintShipment()
         {
             Console.WriteLine("----------Express Shipment----------");
-            base.PrintShipment();
+            
+            Console.WriteLine($"Tracking Code: {TrackingCode}");
+            Console.WriteLine($"Description: {Description}");
+            Console.WriteLine($"Weight: {Weight}");
+            Console.WriteLine($"Delivery Fee: {DeliveryFee}");
+            Console.WriteLine($"Estimated Cost: {EstimatedCost}");
             Console.WriteLine($"ExtraFee: {ExtraFee}");
+        }
+
+        public override  string GetTrackingStatus()
+        {
+            return $"Shipment {TrackingCode} is Out for Delivery.";
+        }
+
+        public override string CalculateInsurance()
+        {
+            return "Express Shipment Insurance :" + (decimal)(EstimatedCost * 0.08);
         }
     }
 }

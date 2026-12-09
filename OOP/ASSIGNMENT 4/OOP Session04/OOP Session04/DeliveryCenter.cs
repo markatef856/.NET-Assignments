@@ -1,10 +1,10 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
-using OOP_Session02;
-using OOP_Session03;
 
-namespace OOP_Session02
+using OOP_Session04;
+
+namespace OOP_Session04
 {
     public class DeliveryCenter
     {
@@ -65,6 +65,26 @@ namespace OOP_Session02
                 }
             }
             return false;
+        }
+        public void PrintTrackingStatuses()
+        {
+            foreach (ITrackable t in shipments)
+            {
+                if (t != null)
+                {
+                    Console.WriteLine(t.GetTrackingStatus());
+                }
+            }
+        }
+        public void CalculateInsurance()
+        {
+            foreach (IInsurable i in shipments)
+            {
+                if (i != null)
+                {
+                    Console.WriteLine(i.CalculateInsurance() + " EGP");
+                }
+            }
         }
         public void PrintAllShipments()
         {

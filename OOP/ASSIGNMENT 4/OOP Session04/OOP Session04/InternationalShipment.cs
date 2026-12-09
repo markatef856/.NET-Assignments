@@ -1,11 +1,11 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
-using OOP_Session02;
+using OOP_Session04;
 
-namespace OOP_Session02
+namespace OOP_Session04
 {
-    public class InternationalShipment : Shipment
+    public class InternationalShipment : Shipment , ITrackable, IInsurable
     {
         public InternationalShipment()
         {
@@ -58,19 +58,34 @@ namespace OOP_Session02
         {
             get
             {
-                return base.EstimatedCost + (double)CustomsFee;
+                return (double)DeliveryFee + (Weight * 5) + (double)CustomsFee;
             }
         }
         public override void PrintShipment()
         {
             Console.WriteLine("----------International Shipment----------");
-            base.PrintShipment();
+            
+            Console.WriteLine($"Tracking Code: {TrackingCode}");
+            Console.WriteLine($"Description: {Description}");
+            Console.WriteLine($"Weight: {Weight}");
+            Console.WriteLine($"Delivery Fee: {DeliveryFee}");
+            Console.WriteLine($"Estimated Cost: {EstimatedCost}");
             Console.WriteLine($"DestinationCountry: {DestinationCountry}");
             Console.WriteLine($"CustomsFee: {CustomsFee}");
         }
         public virtual void GenerateCustomsReport()
         {
             Console.WriteLine($"Customs Report for {TrackingCode}: Destination = {DestinationCountry}, Customs Fee = {CustomsFee}");
+        }
+
+        public override string GetTrackingStatus()
+        {
+            return $"Shipment {TrackingCode} has been Delivered.";
+        }
+
+        public override string CalculateInsurance()
+        {
+            return "International Shipment Insurance :" + (decimal)(EstimatedCost * 0.12);
         }
     }
 }
