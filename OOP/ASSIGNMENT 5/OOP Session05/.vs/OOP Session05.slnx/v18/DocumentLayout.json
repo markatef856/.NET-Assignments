@@ -1,0 +1,219 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|c:\\users\\pc\\source\\repos\\.net assignments\\oop\\assignment 5\\oop session05\\oop session05\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|solutionrelative:oop session05\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|c:\\users\\pc\\source\\repos\\.net assignments\\oop\\assignment 5\\oop session05\\oop session05\\deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|solutionrelative:oop session05\\deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|c:\\users\\pc\\source\\repos\\.net assignments\\oop\\assignment 5\\oop session05\\oop session05\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|solutionrelative:oop session05\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|c:\\users\\pc\\source\\repos\\.net assignments\\oop\\assignment 5\\oop session05\\oop session05\\standardshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|solutionrelative:oop session05\\standardshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|c:\\users\\pc\\source\\repos\\.net assignments\\oop\\assignment 5\\oop session05\\oop session05\\shipment.tracking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|solutionrelative:oop session05\\shipment.tracking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|c:\\users\\pc\\source\\repos\\.net assignments\\oop\\assignment 5\\oop session05\\oop session05\\shipmentextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|solutionrelative:oop session05\\shipmentextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|c:\\users\\pc\\source\\repos\\.net assignments\\oop\\assignment 5\\oop session05\\oop session05\\deliveryutilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|solutionrelative:oop session05\\deliveryutilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|c:\\users\\pc\\source\\repos\\.net assignments\\oop\\assignment 5\\oop session05\\oop session05\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|solutionrelative:oop session05\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|c:\\users\\pc\\source\\repos\\.net assignments\\oop\\assignment 5\\oop session05\\oop session05\\priorityinternationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|solutionrelative:oop session05\\priorityinternationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|c:\\users\\pc\\source\\repos\\.net assignments\\oop\\assignment 5\\oop session05\\oop session05\\internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|solutionrelative:oop session05\\internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|c:\\users\\pc\\source\\repos\\.net assignments\\oop\\assignment 5\\oop session05\\oop session05\\expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F1BE491-074A-10D9-6381-78A261C1BE35}|OOP Session05\\OOP Session05.csproj|solutionrelative:oop session05\\expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\Program.cs",
+              "RelativeDocumentMoniker": "OOP Session05\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\Program.cs",
+              "RelativeToolTip": "OOP Session05\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T08:25:43.865Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DeliveryCenter.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\DeliveryCenter.cs",
+              "RelativeDocumentMoniker": "OOP Session05\\DeliveryCenter.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\DeliveryCenter.cs",
+              "RelativeToolTip": "OOP Session05\\DeliveryCenter.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAgwCUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T14:17:03.331Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Shipment.Tracking.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\Shipment.Tracking.cs",
+              "RelativeDocumentMoniker": "OOP Session05\\Shipment.Tracking.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\Shipment.Tracking.cs",
+              "RelativeToolTip": "OOP Session05\\Shipment.Tracking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T22:48:35.869Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ShipmentExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\ShipmentExtensions.cs",
+              "RelativeDocumentMoniker": "OOP Session05\\ShipmentExtensions.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\ShipmentExtensions.cs",
+              "RelativeToolTip": "OOP Session05\\ShipmentExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T22:43:46.346Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Shipment.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\Shipment.cs",
+              "RelativeDocumentMoniker": "OOP Session05\\Shipment.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\Shipment.cs",
+              "RelativeToolTip": "OOP Session05\\Shipment.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAADwv4wAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T12:45:48.816Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ExpressShipment.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\ExpressShipment.cs",
+              "RelativeDocumentMoniker": "OOP Session05\\ExpressShipment.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\ExpressShipment.cs",
+              "RelativeToolTip": "OOP Session05\\ExpressShipment.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAA9wEgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T12:57:53.638Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StandardShipment.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\StandardShipment.cs",
+              "RelativeDocumentMoniker": "OOP Session05\\StandardShipment.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\StandardShipment.cs",
+              "RelativeToolTip": "OOP Session05\\StandardShipment.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwDYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T12:57:36.145Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DeliveryUtilities.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\DeliveryUtilities.cs",
+              "RelativeDocumentMoniker": "OOP Session05\\DeliveryUtilities.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\DeliveryUtilities.cs",
+              "RelativeToolTip": "OOP Session05\\DeliveryUtilities.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:17:56.411Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InternationalShipment.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\InternationalShipment.cs",
+              "RelativeDocumentMoniker": "OOP Session05\\InternationalShipment.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\InternationalShipment.cs",
+              "RelativeToolTip": "OOP Session05\\InternationalShipment.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAYwGMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T12:58:07.773Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PriorityInternationalShipment.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\PriorityInternationalShipment.cs",
+              "RelativeDocumentMoniker": "OOP Session05\\PriorityInternationalShipment.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\PriorityInternationalShipment.cs",
+              "RelativeToolTip": "OOP Session05\\PriorityInternationalShipment.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T12:58:15.307Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DeliveryAddress.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\DeliveryAddress.cs",
+              "RelativeDocumentMoniker": "OOP Session05\\DeliveryAddress.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\.NET ASSIGNMENTS\\OOP\\ASSIGNMENT 5\\OOP Session05\\OOP Session05\\DeliveryAddress.cs",
+              "RelativeToolTip": "OOP Session05\\DeliveryAddress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T12:53:12.255Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
