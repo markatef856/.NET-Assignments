@@ -1,0 +1,17 @@
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\C# ADVANCED\C# Advanced Session01\C# Advanced Session01\C# Advanced Session01\obj\Debug\net10.0\C# Advanced Session01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\C# ADVANCED\C# Advanced Session01\C# Advanced Session01\C# Advanced Session01\obj\Debug\net10.0\C# Advanced Session01.AssemblyInfoInputs.cache
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\C# ADVANCED\C# Advanced Session01\C# Advanced Session01\C# Advanced Session01\obj\Debug\net10.0\C# Advanced Session01.AssemblyInfo.cs
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\C# ADVANCED\C# Advanced Session01\C# Advanced Session01\C# Advanced Session01\obj\Debug\net10.0\C# Advanced Session01.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\C# ADVANCED\C# Advanced Session01\C# Advanced Session01\C# Advanced Session01\obj\Debug\net10.0\C# Advanced Session01.sourcelink.json
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\C# ADVANCED\C# Advanced Session01\C# Advanced Session01\C# Advanced Session01\bin\Debug\net10.0\C# Advanced Session01.exe
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\C# ADVANCED\C# Advanced Session01\C# Advanced Session01\C# Advanced Session01\bin\Debug\net10.0\C# Advanced Session01.deps.json
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\C# ADVANCED\C# Advanced Session01\C# Advanced Session01\C# Advanced Session01\bin\Debug\net10.0\C# Advanced Session01.runtimeconfig.json
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\C# ADVANCED\C# Advanced Session01\C# Advanced Session01\C# Advanced Session01\bin\Debug\net10.0\C# Advanced Session01.runtimeconfig.dev.json
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\C# ADVANCED\C# Advanced Session01\C# Advanced Session01\C# Advanced Session01\bin\Debug\net10.0\C# Advanced Session01.dll
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\C# ADVANCED\C# Advanced Session01\C# Advanced Session01\C# Advanced Session01\bin\Debug\net10.0\C# Advanced Session01.pdb
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\C# ADVANCED\C# Advanced Session01\C# Advanced Session01\C# Advanced Session01\obj\Debug\net10.0\C# Advanced Session01.dll
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\C# ADVANCED\C# Advanced Session01\C# Advanced Session01\C# Advanced Session01\obj\Debug\net10.0\refint\C# Advanced Session01.dll
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\C# ADVANCED\C# Advanced Session01\C# Advanced Session01\C# Advanced Session01\obj\Debug\net10.0\C# Advanced Session01.pdb
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\C# ADVANCED\C# Advanced Session01\C# Advanced Session01\C# Advanced Session01\obj\Debug\net10.0\C# Advanced Session01.genruntimeconfig.cache
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\C# ADVANCED\C# Advanced Session01\C# Advanced Session01\C# Advanced Session01\obj\Debug\net10.0\ref\C# Advanced Session01.dll
+C:\Users\PC\source\repos\.NET ASSIGNMENTS\C# ADVANCED\C# Advanced Session01\C# Advanced Session01\C# Advanced Session01\obj\Debug\net10.0\C# Advan.484D32CE.Up2Date
